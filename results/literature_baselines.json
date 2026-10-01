@@ -1,0 +1,16 @@
+{
+  "paper": "Zweers, Bhulai & van der Mei (2020), EJOR 283(3), 954-971, doi:10.1016/j.ejor.2019.11.067",
+  "note": "analysis only; the submission is ExpectedBlockingStrategy (results/results.json). Reshuffles per retrieval.",
+  "train": {
+    "greedy": 0.7873,
+    "paper_index_median_frames_12h": 0.7943,
+    "pairwise_on_median_frames_12h": 0.7328,
+    "submission": 0.6464
+  },
+  "test": {
+    "greedy": 0.7687,
+    "paper_index_median_frames_12h": 0.8045,
+    "pairwise_on_median_frames_12h": 0.7113,
+    "submission": 0.6679
+  }
+}

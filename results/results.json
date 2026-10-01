@@ -1,0 +1,20 @@
+{
+  "total_events": 19508,
+  "placement_events": 9861,
+  "retrieval_events": 9647,
+  "total_reshuffles": 6443,
+  "reshuffles_per_retrieval": 0.6679,
+  "reshuffle_percentage": 40.04,
+  "max_reshuffles_single": 4,
+  "retrievals_with_reshuffles": 3863,
+  "hard_constraint_violations": 0,
+  "placement_failures": 0,
+  "errors": 0,
+  "final_yard_count": 5985,
+  "elapsed_sec": 117.72,
+  "score_reshuffles": 5.7,
+  "score_violations": 10.0,
+  "quantitative_score": 15.7,
+  "strategy": "solution.my_strategy.ExpectedBlockingStrategy",
+  "data_dir": "data/test"
+}

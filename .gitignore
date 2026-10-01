@@ -1,0 +1,12 @@
+web/node_modules/
+web/dist/
+__pycache__/
+.pytest_cache/
+
+# local secrets (never commit)
+.env
+.env.*
+web/.env.local
+results/latest_run.json
+!.env.example
+.DS_Store
