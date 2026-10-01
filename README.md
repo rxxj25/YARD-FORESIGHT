@@ -102,7 +102,7 @@ Everything difficult lives in predicting *T*. Each box gets a small **probabilit
 ### 4.1 System overview
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph DATA["📦 Data (DP World assessment)"]
         L[yard_layout.json]
         S[vessel_schedule.json]
